@@ -1,0 +1,8 @@
+import react from "react"
+import { useRef , useEffect} from "react"
+
+useEffect((pr) => {handleClick(Hell);}, ["First"]);
+
+const input=useRef("test");
+
+const pure = React.createElement("h1", {width="300px"} , "hello this is content");
